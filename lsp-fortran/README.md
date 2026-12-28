@@ -17,6 +17,11 @@ brew install fortls
 pip install fortls
 ```
 
+**Note:** `fortls` relies on source code formatting to provide accurate 
+hover and signature help. It is recommended to use in conjunction 
+with the `formatter-findent` plugin to ensure the quality of the 
+experience.
+
 
 ## What it does
 
