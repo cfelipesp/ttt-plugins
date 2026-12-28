@@ -4,9 +4,19 @@ Auto-configures `fortls` as the Fortran language server for ttt.
 
 ## Requirements
 
-Install the language server binary:
+Install the fortls language server binary:
 
-Install via your system package manager (e.g. `apt install fortran-language-server` or `brew install fortls`)
+```sh
+# Debian/Ubuntu
+sudo apt install fortran-language-server
+
+# macOS
+brew install fortls
+
+# pip
+pip install fortls
+```
+
 
 ## What it does
 
